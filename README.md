@@ -35,7 +35,7 @@ dotnet run --project src/CSharp15.MemoryPreview
 
 1. In `DescribePayment`, comment out the `PaymentPending` branch and rebuild. Observe the exhaustiveness diagnostic, then restore the branch.
 
-2. Add a new type derived from `DeliveryStatus` in `Models.cs` and observe that the exhaustive `switch` expressions require attention; then restore the original code.
+2. Add a new type derived from `DeliveryStatus` in `Models.cs` and observe that the exhaustive `switch` expressions require attention, then restore the original code.
 
 3. In `Collections`, replace the `OrdinalIgnoreCase` comparer with the default comparer and compare the number of unique customers.
 
@@ -43,4 +43,4 @@ dotnet run --project src/CSharp15.MemoryPreview
 
 5. In `OrderIndexers`, explain that `ElementAt` can have linear cost: syntactic sugar does not turn an enumerable into a list.
 
-6. Run the memory-safety project only after explaining that it is a **preview**.
+6. Run the memory-safety project only after understanding that it is a **preview feature**.
